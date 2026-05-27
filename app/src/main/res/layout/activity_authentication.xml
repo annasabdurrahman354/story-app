@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".view.AuthenticationActivity">
+
+    <fragment
+        android:id="@+id/nav_host_fragment_content_authentication"
+        android:name="androidx.navigation.fragment.NavHostFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:defaultNavHost="true"
+        app:navGraph="@navigation/nav_auth" />
+
+    <com.google.android.material.circularreveal.CircularRevealFrameLayout
+        android:id="@+id/sheet"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:layout_margin="10dp"
+        android:visibility="invisible"
+        app:layout_behavior="@string/fab_transformation_sheet_behavior">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/secondaryColor"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="6dp"
+            app:cardUseCompatPadding="true">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RadioGroup
+                    android:id="@+id/rdg_language"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:paddingEnd="6dp">
+
+                    <RadioButton
+                        android:id="@+id/rdbEnglish"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:buttonTint="@color/grey_800"
+                        android:fontFamily="@font/poppins"
+                        android:text="@string/str_english"
+                        android:textColor="#212121"
+                        tools:ignore="TextContrastCheck,TextContrastCheck,TextContrastCheck" />
+
+                    <RadioButton
+                        android:id="@+id/rdbIndonesian"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:buttonTint="@color/grey_800"
+                        android:fontFamily="@font/poppins"
+                        android:text="@string/str_indonesian" />
+                </RadioGroup>
+
+                <Button
+                    android:id="@+id/btnClose"
+                    style="@style/Widget.AppCompat.Button.Colored"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/primaryColor"
+                    android:fontFamily="@font/poppins_medium"
+                    android:text="@string/str_close"
+                    android:textAllCaps="false"
+                    app:icon="@drawable/ic_close_24"
+                    app:iconPadding="1dp"
+                    tools:ignore="TextContrastCheck" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </com.google.android.material.circularreveal.CircularRevealFrameLayout>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabLanguage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:layout_margin="22dp"
+        android:contentDescription="@string/str_change_language"
+        android:src="@drawable/ic_language_24"
+        app:fabSize="mini"
+        app:tint="@color/grey_800"
+        tools:ignore="ImageContrastCheck,ImageContrastCheck" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

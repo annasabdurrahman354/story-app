@@ -1,0 +1,15 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".view.MainActivity">
+    <group android:checkableBehavior="single">
+        <item android:id="@+id/menu_english"
+            android:title="@string/str_english" />
+        <item android:id="@+id/menu_indonesian"
+            android:title="@string/str_indonesian" />
+    </group>
+    <group>
+        <item
+            android:id="@+id/menu_logout"
+            android:title="@string/str_logout" />
+    </group>
+</menu>

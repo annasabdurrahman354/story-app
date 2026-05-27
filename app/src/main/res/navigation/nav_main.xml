@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@id/HomeFragment">
+
+    <fragment
+        android:id="@+id/HomeFragment"
+        android:name="com.bangkit.storyapp.view.fragment.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_HomeFragment_to_AddStoryFragment"
+            app:destination="@id/AddStoryFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+        <action
+            android:id="@+id/action_HomeFragment_to_StoryDetailFragment"
+            app:destination="@id/StoryDetailFragment"
+            app:enterAnim="@anim/slide_up"
+            app:exitAnim="@anim/stationary"
+            app:popEnterAnim="@anim/stationary"
+            app:popExitAnim="@anim/slide_down"/>
+        <action
+            android:id="@+id/action_HomeFragment_to_MapsFragment"
+            app:destination="@id/MapFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/AddStoryFragment"
+        android:name="com.bangkit.storyapp.view.fragment.AddStoryFragment"
+        android:label="New Story"
+        tools:layout="@layout/fragment_add_story" />
+    <fragment
+        android:id="@+id/StoryDetailFragment"
+        android:name="com.bangkit.storyapp.view.fragment.StoryDetailFragment"
+        android:label="Story Detail"
+        tools:layout="@layout/fragment_story_detail" />
+    <fragment
+        android:id="@+id/MapFragment"
+        android:name="com.bangkit.storyapp.view.fragment.MapFragment"
+        android:label="fragment_map"
+        tools:layout="@layout/fragment_map" >
+        <action
+            android:id="@+id/action_MapFragment_to_AddStoryFragment"
+            app:destination="@id/AddStoryFragment" />
+        <action
+            android:id="@+id/action_MapFragment_to_StoryDetailFragment"
+            app:destination="@id/StoryDetailFragment" />
+    </fragment>
+</navigation>
